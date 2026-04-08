@@ -1,0 +1,6 @@
+#name: smartlife_agent
+#entrypoint: app.agent:get_root_agent
+#runtime: python
+agents:
+  - name: smartlife_agent
+    entrypoint: app.agent:get_root_agent
